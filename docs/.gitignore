@@ -1,0 +1,10 @@
+# spec-kit-zh repo note: package `specify-cli-zh`, command `specify-zh`.
+# DocFX build output
+_site/
+obj/
+.docfx/
+
+# Temporary files
+*.tmp
+*.log
+
