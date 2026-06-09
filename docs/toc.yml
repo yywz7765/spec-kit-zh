@@ -1,0 +1,20 @@
+# spec-kit-zh repo note: package `specify-cli-zh`, command `specify-zh`.
+# 首页
+- name: 首页
+  href: index.md
+
+# 入门部分
+- name: 开始使用
+  items:
+    - name: 安装指南
+      href: installation.md
+    - name: 快速开始
+      href: quickstart.md
+    - name: 升级指南
+      href: upgrade.md
+
+# 开发工作流
+- name: 开发
+  items:
+    - name: 本地开发
+      href: local-development.md
